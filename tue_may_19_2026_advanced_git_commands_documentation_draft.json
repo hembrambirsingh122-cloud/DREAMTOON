@@ -1,0 +1,67 @@
+{
+  "currentUserLogin": "hembrambirsingh122-cloud",
+  "threadUrl": "https://github.com/copilot/c/f5ae4f37-7502-42b3-9b47-d02f07be53ce",
+  "threadName": "Advanced Git commands documentation draft",
+  "messages": [
+    {
+      "id": "root",
+      "role": "user",
+      "createdAt": "",
+      "threadID": "",
+      "references": null
+    },
+    {
+      "id": "0180bbbb-8e64-466b-89ff-ea12ac8d9729",
+      "parentMessageID": "root",
+      "intent": "conversation",
+      "role": "user",
+      "content": "I need help with this GitHub Docs page: https://docs.github.com/en/apps/creating-github-apps/about-creating-github-apps/about-creating-github-apps.md",
+      "createdAt": "2026-05-19T05:55:46.343093937Z",
+      "threadID": "f5ae4f37-7502-42b3-9b47-d02f07be53ce",
+      "references": [],
+      "skillExecutions": []
+    },
+    {
+      "id": "b2f5c35c-92a0-4ef6-bb82-d4b8702219d7",
+      "parentMessageID": "0180bbbb-8e64-466b-89ff-ea12ac8d9729",
+      "intent": "conversation",
+      "role": "assistant",
+      "content": "I found the GitHub documentation about creating GitHub Apps! Here's what you should know:\n\n## About Creating GitHub Apps\n\n[GitHub Apps](https://docs.github.com/en/apps/creating-github-apps/about-creating-github-apps/about-creating-github-apps) are integrations that automate processes and extend GitHub's functionality. Common use cases include:\n\n- **Automating tasks** or background processes\n- **\"Sign in with GitHub\"** functionality for user authentication\n- **Developer tools** that can act on behalf of users\n- **Integrating external services** with GitHub\n\n### Key Differences from OAuth Apps\n\nGitHub Apps are similar to OAuth apps in that they use OAuth 2.0, but they have important advantages:\n- Can act **independently** of a user (not just on behalf of users)\n- Come with **built-in webhooks**\n- Have **narrow, specific permissions**\n- Can be installed on organizations and personal accounts with access to specific repositories\n\n## Building a GitHub App\n\nThe process involves:\n\n1. **Register your app** - See [Registering a GitHub App](https://docs.github.com/en/apps/creating-github-apps/registering-a-github-app/registering-a-github-app)\n2. **Write code** - Add functionality using credentials from your registration\n3. **Host it** - Deploy on a server or device depending on your app type\n4. **Install it** - Install on your account or share it publicly\n\n## App Types\n\nYou can build GitHub Apps that:\n\n- **Act on behalf of a user** (user access tokens) - Limited by app permissions and user permissions\n- **Act on their own behalf** (installation access tokens) - Limited only by app permissions\n- **Respond to webhooks** - React to GitHub events\n- **Take specific actions** - Based on the permissions you configure\n\nWould you like help with any specific aspect of creating GitHub Apps, such as registering one, writing code, or understanding permissions?",
+      "createdAt": "2026-05-19T05:55:46.343855797Z",
+      "threadID": "f5ae4f37-7502-42b3-9b47-d02f07be53ce",
+      "references": [],
+      "skillExecutions": [
+        {
+          "slug": "support-search",
+          "status": "completed",
+          "arguments": "{\"rawUserQuery\": \"I need help with GitHub Docs page about creating GitHub Apps\"}",
+          "references": [],
+          "callId": "toolu_vrtx_01A21tqro1WNSdGD5KgiVday"
+        }
+      ]
+    },
+    {
+      "id": "7b91de11-2c7b-49a0-ad6a-3990e8cb24f5",
+      "parentMessageID": "b2f5c35c-92a0-4ef6-bb82-d4b8702219d7",
+      "role": "user",
+      "content": "I've drafted an issue documenting advanced Git commands. The draft includes explanations and examples for git stash, git cherry-pick, git revert, and git reset as requested.\n\nWould you like me to include relevant code examples or a practical guide to help illustrate these commands further",
+      "createdAt": "2026-05-19T06:02:15.611Z",
+      "threadID": "f5ae4f37-7502-42b3-9b47-d02f07be53ce",
+      "references": [],
+      "skillExecutions": []
+    },
+    {
+      "id": "355a02b8-ffb3-45eb-9f7a-f79136182fd8",
+      "parentMessageID": "7b91de11-2c7b-49a0-ad6a-3990e8cb24f5",
+      "intent": "conversation",
+      "role": "assistant",
+      "model": "",
+      "content": "That sounds like a great draft! Yes, including relevant code examples and a practical guide would definitely enhance the issue and make it more valuable for users. Here are some suggestions:\n\n## What to Include\n\n### 1. **Code Examples for Each Command**\nFor each command (git stash, git cherry-pick, git revert, git reset), provide:\n- Basic syntax\n- Common use cases with examples\n- Before/after state of the repository\n\n**Example structure:**\n```bash\n# git stash - Save work in progress\ngit stash save \"WIP: feature description\"\ngit stash list\ngit stash pop\n```\n\n### 2. **Practical Scenarios**\nShow real-world situations where each command is useful:\n- **git stash**: Switching branches without committing incomplete work\n- **git cherry-pick**: Applying a specific commit from another branch\n- **git revert**: Safely undoing a committed change while preserving history\n- **git reset**: Unstaging files or moving HEAD to a previous commit\n\n### 3. **Visual Comparisons**\nInclude tables or diagrams comparing:\n- When to use `reset` vs `revert`\n- Different stash options (pop vs apply)\n- Cherry-pick vs merge vs rebase\n\n### 4. **Common Pitfalls & Tips**\nHighlight:\n- When NOT to use these commands (e.g., don't reset on public branches)\n- Recovery options if something goes wrong\n- Best practices for each command\n\n### 5. **Interactive Examples**\nShow step-by-step walkthroughs with actual command output\n\n---\n\n**Would you like me to:**\n1. Help you draft specific sections with examples?\n2. Review your current draft issue?\n3. Create the issue in a specific repository?\n\nIf you'd like me to help with any of these, just let me know the repository where you want to create/update the issue!",
+      "createdAt": "2026-05-19T06:02:21.436876283Z",
+      "threadID": "f5ae4f37-7502-42b3-9b47-d02f07be53ce",
+      "references": [],
+      "skillExecutions": []
+    }
+  ],
+  "files": {}
+}
